@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Vinisha - Showcasing skills, projects, achievements and more.">
+  <meta name="keywords" content="Portfolio, Resume, Web Developer, HTML, CSS, JavaScript">
+  <title>Vinisha S | Portfolio</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      background:lavender;
+      color:black;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      background:#222;
+      color: white;
+
+     text-align: center;
+      padding: 20px 10px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      animation: fadeInDown 1s ease-in-out;
+    }
+header img {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      animation: spin 4s infinite linear;
+    }
+
+    @keyframes spin {
+      from {transform: rotate(0deg);}
+      to {transform: rotate(360deg);}
+    }
+
+   
+    nav ul {
+      list-style: none;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 30px 10px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+      animation: fadeInUp 1s ease-in-out;
+    }
+
+    @keyframes fadeInUp {
+      from {opacity: 0; transform: translateY(20px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+    form input, form textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      font-size: 1em;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+
+    form button {
+      background: #007BFF;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      font-size: 1em;
+      cursor: pointer;
+      border-radius: 4px;
+    }
+
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+   </style>
+</head>
+<body>
+
+  <header>
+    <h1>Vinisha S</h1>
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Technical Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#languages">Languages</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <div class="card">
+      <p>A motivated, Enthusiastic student with hands-on experience in Full Stack Development. Proficient in Python,Java,HTML, CSS, SQL with a strong understanding of building user-focused web applications. Demonstrated leadership by organizing a large-scale college symposium,
+showcasing skills in coordination, communication, and problem-solving. Actively participated in Smart India Hackathon and Generative AI programs. Seeking opportunities to contribute to impactful tech-driven projects.</p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2> Technical Skills</h2>
+    <div class="card">
+      <ul>
+        <li>Python,Java</li>
+        <li>HTML, CSS, JavaScript</li>
+        <li>Responsive Design</li>
+        <li>Git & GitHub</li>
+        <li>Basic React / Bootstrap</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="card projects">
+      <h3>Project 1:VR Reality Navigation Assistant </h3>
+         <p>◦ This project showcases an innovative Arduino-based system that seamlessly integrates ultrasonic sensing
+and sound generation capabilities for visually impaired.
+◦ Ultrasonic sensor measures distance and sends readings to the serial monitor.Two buttons trigger different
+sound frequencies (1 kHz and 500 Hz) on the buzzer. Buttons have debounce functionality to prevent
+multiple triggers.
+◦ Tools Used:Arduino IDE,Serial monitor.</p>
+       <h3>Project 2:UI/UX</h3>
+        <p>◦ Conceptualized and designed user-friendly interfaces for web and mobile applications using Figma, Built
+interactive prototypes to showcase design ideas and gather user feedback in an online environment and
+implemented improvements based on user insights and feedback, Learnt UI/UX best practices to enhance
+user engagement and streamline digital experience
+◦Tools used : Figma</p>
+        </div>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div class="card">
+      <p><strong>Bachelor's Degree in Computer Science and Engineering</strong><br>
+      in AIHT, Final Year</p>
+    </div>
+  </section>
+
+  <section id="languages">
+    <h2>Languages</h2>
+    <div class="card">
+      <ul>
+        <li>Tamil</li>
+        <li>English</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="achievements">
+    <h2>Achievements</h2>
+    <div class="card">
+      <ul>
+        <li>I have participated in the Smart India Internal Hackathon 2024</li>
+        <li>I completed SAWIT.AI Learnathon program,it helps to gain knowledge about the Generative AI</li>
+        </ul>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <div class="card">
+      <form id="contact-form">
+        <input type="text" name="from_name" placeholder="Your Name" required>
+        <input type="email" name="from_email" placeholder="Your Email" required>
+        <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+      <p id="form-status"></p>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 Vinisha S. All rights reserved.
+  </footer>
+  <script>
+    (function(){
+     document.getElementById('contact-form').addEventListener('submit', function(e) {
+ e.preventDefault();
+
+  const name = document.getElementById('name').value.trim();
+  const email = document.getElementById('email').value.trim();
+  const message = document.getElementById('message').value.trim();
+
+  if (!name || !email || !message) {
+    alert('Please fill in all fields.');
+    return;
+  }
+  alert('Thank you for contacting me, ' + name + '!');
+  this.reset();
+});
+  </script>
+
+</body>
+</html>
